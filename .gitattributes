@@ -1,0 +1,5 @@
+/InputDecks/Singh_NCOMMS_2026/TACO1_elec.xml filter=lfs diff=lfs merge=lfs -text
+/InputDecks/Singh_NCOMMS_2026/TACO1_elec_0.5.xml filter=lfs diff=lfs merge=lfs -text
+/InputDecks/Singh_NCOMMS_2026/TACO1_elec_0.xml filter=lfs diff=lfs merge=lfs -text
+* !text !filter !merge !diff
+*.xml filter=lfs diff=lfs merge=lfs -text
